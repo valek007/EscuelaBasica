@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module EscuelaBasica {
+	requires lombok;
+}

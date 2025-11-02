@@ -1,0 +1,23 @@
+# Eclipse
+/.classpath
+/.project
+/.settings/
+
+# Compiled class files
+/bin/
+/out/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Maven / Gradle (si usas)
+target/
+build/
